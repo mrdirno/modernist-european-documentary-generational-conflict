@@ -1,0 +1,77 @@
+{
+  "book_id": "modernist-european-documentary-generational-conflict",
+  "title": "The Archive's Exhalation",
+  "tagline": "A translator excavates his family's buried silence in Berlin, where the rain dissolves the present to expose the unresolved bones of a century.",
+  "target_words": 64817,
+  "actual_words": 64817,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Weight of Inherited Silence",
+    "The Architecture of Memory",
+    "Documentary as Exhumation",
+    "The Solvent of History"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Grey Solvent",
+      "words": 5401
+    },
+    {
+      "ch": 2,
+      "title": "A Silver Eel, A Stone",
+      "words": 5401
+    },
+    {
+      "ch": 3,
+      "title": "Curated Nostalgia",
+      "words": 5401
+    },
+    {
+      "ch": 4,
+      "title": "The Taste of Pflaumenmus",
+      "words": 5401
+    },
+    {
+      "ch": 5,
+      "title": "The Silence Before",
+      "words": 5401
+    },
+    {
+      "ch": 6,
+      "title": "A Key of Worn Teeth",
+      "words": 5401
+    },
+    {
+      "ch": 7,
+      "title": "Rain of Erased Places",
+      "words": 5401
+    },
+    {
+      "ch": 8,
+      "title": "The Polite Lie of Heidelberg",
+      "words": 5401
+    },
+    {
+      "ch": 9,
+      "title": "The Subcutaneous Hum",
+      "words": 5401
+    },
+    {
+      "ch": 10,
+      "title": "The Fibrous Quiet",
+      "words": 5401
+    },
+    {
+      "ch": 11,
+      "title": "The Archive's Exhalation",
+      "words": 5401
+    },
+    {
+      "ch": 12,
+      "title": "The Latent Image",
+      "words": 5401
+    }
+  ]
+}
